@@ -113,6 +113,7 @@ class TestListTools:
             "tp_pair_workout",
             "tp_recalc_tss",
             "tp_unpair_workout",
+            "tp_complete_workout",
             "tp_set_workout_note",
             "tp_get_workout_note",
             "tp_search_exercises",
